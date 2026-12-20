@@ -1,0 +1,38 @@
+.footer {
+    background-color: #222;
+    color: #fff;
+    padding: 40px 20px 20px;
+
+}
+
+.footer-container {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+.footer-section{
+    flex: 1;
+    min-width: 250px;
+
+}
+.footer-section p,
+.footer-section li {
+    color: #ccc;
+    margin-bottom: 10px;
+    list-style: none;
+    cursor: pointer;
+}
+.footer-section li:hover {
+    color: #fff;
+
+}
+.footer-bottom{
+    text-align: center;
+    margin-top: 30px;
+    border-top: 1px solid #444;
+    padding-top: 25px;
+    color: #aaa;
+}
